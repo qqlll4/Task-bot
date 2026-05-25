@@ -21,6 +21,6 @@
 
 1. Склонируйте репозиторий:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/task-bot.git](https://github.com/YOUR_USERNAME/task-bot.git)
+   git clone [https://github.com/YOUR_USERNAME/Task-bot.git](https://github.com/YOUR_USERNAME/task-bot.git)
    cd task-bot
    ```
